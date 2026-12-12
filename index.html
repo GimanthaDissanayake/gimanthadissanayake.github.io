@@ -1,254 +1,146 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Gimantha Dissanayake</title>
-<meta charset="UTF-8">
-<meta name="description" content="Hi!, I am Gimantha Dissanayake, a software developer passionate about web developing " />
-<meta name="author" content="Hirantha Peiris" />
-<meta name="keywords" content="Gimantha, gimantha, Dissanayake, dissanayake, Gimantha Dissanayake, university of ruhuna, nibm, National Institute of Business Management, fullstack, web developer" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<!-- Favicon -->   
-<link href="favicon.ico" rel="shortcut icon" type="image/x-icon" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gimantha Dissanayake | IT Consultant, AI Engineering</title>
+  <meta name="description" content="IT consultant building practical AI solutions, backed by years of hands-on software engineering.">
+  <meta name="author" content="Gimantha Dissanayake">
+  <link rel="canonical" href="https://gimanthadissanayake.github.io/">
+  <link rel="icon" href="favicon.ico">
 
-<!-- Stylesheets -->
-<link rel="stylesheet" href="css/bootstrap.css"/>
-<link rel="stylesheet" href="css/reset.css"/>
-<link rel="stylesheet" href="css/style.css"/>
-    <link rel="stylesheet" href="css/animate.css"/>
-<link rel="stylesheet" href="css/magnific-popup.css"/> 
-    
-<!-- Google Web fonts -->
-<link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Gimantha Dissanayake | IT Consultant, AI Engineering">
+  <meta property="og:description" content="IT consultant building practical AI solutions, backed by years of hands-on software engineering.">
+  <meta property="og:url" content="https://gimanthadissanayake.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Gimantha Dissanayake | IT Consultant, AI Engineering">
+  <meta name="twitter:description" content="IT consultant building practical AI solutions, backed by years of hands-on software engineering.">
 
-<!-- Font icons -->
-<link rel="stylesheet" href="icon-fonts/fontawesome-free/css/all.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/konpa/devicon@master/devicon.min.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Gimantha Dissanayake",
+    "jobTitle": "IT Consultant, AI Engineering",
+    "url": "https://gimanthadissanayake.github.io/",
+    "email": "mailto:gimanthad@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/gimantha-dissanayake",
+      "https://github.com/GimanthaDissanayake"
+    ]
+  }
+  </script>
 
-<!--[if lt IE 9]>
-  <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-  <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-<![endif]-->
-
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --ink: #14213d;
+      --paper: #f6f3ec;
+      --rule: #cfc9ba;
+      --muted: #5f6577;
+      --accent: #b4532a;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --serif: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+      font-family: var(--serif);
+      font-size: 1.125rem;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    .name-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: clamp(2rem, 5vw, 4.5rem);
+      background: var(--ink);
+      color: var(--paper);
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.75rem, 6.5vw, 5.5rem);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    h1 span { display: block; }
+    .headline {
+      margin: 1.5rem 0 0;
+      padding-top: 1rem;
+      border-top: 2px solid var(--accent);
+      max-width: 16rem;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c9ccd6;
+    }
+    .content {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(2rem, 5vw, 4.5rem);
+    }
+    .summary {
+      margin: 0;
+      max-width: 26rem;
+      font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+      line-height: 1.4;
+    }
+    .links { list-style: none; margin: 3rem 0; padding: 0; border-top: 1px solid var(--rule); }
+    .links li { border-bottom: 1px solid var(--rule); }
+    .links a {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 1.1rem 0.25rem;
+      color: inherit;
+      text-decoration: none;
+      transition: padding 0.2s, color 0.2s;
+    }
+    .links .label {
+      width: 6.5rem;
+      flex-shrink: 0;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .links .value { flex: 1; }
+    .links .arrow { color: var(--accent); transition: transform 0.2s; }
+    .links a:hover { color: var(--accent); padding-left: 0.75rem; }
+    .links a:hover .arrow { transform: translateX(0.35rem); }
+    .links .main .value { font-weight: 700; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    footer { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); }
+    @media (max-width: 760px) {
+      body { grid-template-columns: 1fr; }
+      .name-panel { padding-top: 4rem; }
+      .links { margin: 2rem 0; }
+      .links .label { width: 5rem; }
+    }
+  </style>
 </head>
 <body>
-    
-     <!-- Preloading --> 
-    <div id="preloader">
-    	<div class="spinner">
-            <div class="uil-ripple-css" style="transform:scale(0.29);"><div></div><div></div></div>
-        </div>
-    </div>
-    
-    <nav>
-        <div class="row">
-            <div class="container">
-                <div class="logo">
-                    <img src="images/logo.png" alt="">
-                </div>
-                <div class="responsive"><i data-icon="m" class="icon"></i></div>
-                <ul class="nav-menu">
-                    <li><a href="#home" class="smoothScroll">Home</a></li>
-                    <li><a href="#about" class="smoothScroll">About</a></li>
-                    <li><a href="#portfolio" class="smoothScroll">Portfolio</a></li>
-                    <li><a href="#contact" class="smoothScroll">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    
-    <!--HOME-->
-    <section class="home" id="home"> 
-            <div class="home-content">
-                <h1><span class="element">Hi! I'm Gimantha</span></h1>
-                <div class="social">
-                    <a href="https://www.linkedin.com/in/gimantha-dissanayake-303630145/?originalSubdomain=lk" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i>  </a>
-                    <a href="https://github.com/GimanthaDissanayake" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>  </a>
-                    <a href="https://twitter.com/gimantha_" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter" aria-hidden="true"></i>  </a>
-                    <a href="https://www.facebook.com/gimantha.dissanayake/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook" aria-hidden="true"></i>  </a>
-                </div>
-                <a class="home-down bounce" href="#about"><i class="fa fa-angle-down"></i></a>
-            </div>
-    </section>
-    <!--ABOUT-->
-    <section class="about" id="about">
-            <div class="container"> 
-                <div class="row">
-                    <div class="col-md-6 about-image wow fadeInUp" data-wow-delay="0.4s">
-                        <img src="images/about.jpg" alt="">
-                    </div>
-                    <div class="col-md-6 about-text wow fadeInUp" data-wow-delay="0.8s">
-                        <div class="out">
-                        <h2>About Me</h2>
-                        <br/>
-                        <p>
-                            I'm a fullstack web developer from Sri Lanka. I enjoy learning new things and playing with new technologies. I have worked with several languages and frameworks but my passion is web developing. I am currently working on my Computer Science Bachelors Degree. 
-                            <br/><br/>
-                            When I am not coding I spend time playing online multiplayer games with friends, watching tv-series and movies. Apart from that I love discovering new innovative ideas by other developers in my free time.
-                        </p>
-                        </div>
-                    </div>
-                </div>
-            </div> <!-- Container end -->
-            <div class="container-fluid gray-bg">
-                <div class="container what-can">
-                    <h2>Programming Languages, Frameworks and Tools</h2><br>
-                    <div class="row">
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-html5"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-css3-alt"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-sass"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-js-square"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-angular"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-vuejs"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-php"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-java"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="devicon-csharp-plain"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="devicon-c-plain"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-python"></i>
-                    </div>
-                    <div class="col-lg-1 col-md-1 col-sm-2 col-4 feature">
-                        <i class="fab fa-npm"></i>
-                    </div>
-                    </div>
-                </div>
-            </div>
-    </section>
-    
-    <!--PORTFOLIO-->
-    <section class="portfolio" id="portfolio">
-        <div class="container">
-            <div class="section-title">
-                <h2>PORTFOLIO</h2>
-                <div class="portfolio_filter">
-                    <ul>
-                        <li class="select-cat" data-filter="*">All</li>
-                        <li data-filter=".web-design">Web Applications</li>
-                        <li data-filter=".aplication">Desktop Applications</li>
-                        <li data-filter=".development">UI Design</li>
-                    </ul>
-                </div>
-            </div>
-            <!--Portfolio Items-->  
-            <div class="row">
-                <div class="col-md-12 col-sm-12 col-12">
-                    <div class="isotope_items row">
-                        <!-- Item -->
-                        <a href="images/work-4.svg" class="single_item link web-design col-md-4 col-sm-6 wow fadeInUp" data-wow-delay="0.3s">
-                            <img src="images/work-4.svg" alt=""> 
-                            <h3>Customer Relations Management System - EchonLabs</h3>
-                        </a> 
-                        <!-- Item -->
-                        <a href="images/work-3.jpg" class="single_item link web-design col-md-4 col-sm-6 wow fadeInUp" data-wow-delay="0.6s">
-                            <img src="images/work-3.jpg" alt=""> 
-                            <h3>Simple Supermarket System - Personal Project</h3>
-                        </a>     
-                        <!-- Item -->
-                        <a href="images/work-2.jpg" class="single_item link aplication col-md-4 col-sm-6 wow fadeInUp" data-wow-delay="0.9s">
-                            <img src="images/work-2.jpg" alt=""> 
-                            <h3>Inventory Management System - Aitken Spence Printing & Packaging (Pvt) Ltd.</h3>
-                        </a>
-                        <!-- Item -->
-                        <a href="images/work-5.jpg" class="single_item link aplication col-md-4 col-sm-6 wow fadeInUp" data-wow-delay="1.2s">
-                            <img src="images/work-5.jpg" alt=""> 
-                            <h3>Land Sales Management System - Kethmi Holdings (Pvt) Ltd.</h3>
-                        </a>
-                                                                  
-                        <!-- Item -->
-                        <a href="images/work-1.jpg" class="single_item link development col-md-4 col-sm-6 wow fadeInUp" data-wow-delay="1.5s">
-                            <img src="images/work-1.jpg" alt=""> 
-                            <h3>KODIAX Landing Page - KODIAX</h3>
-                        </a>
-                    </div>
-                </div>
-                </div>
-        </div>
-    </section>
-    
-    <!-- BLOG -->
-    
-    
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-        <div class="container-fluid gray-bg">
-            <div class="section-title">
-                <h2>GET IN TOUCH</h2>
-                <p>Do you want me to work with you?<br/> Contact me for your project today. </p>
-            </div>
-            <!-- Contact Info -->
-            <div class="row">
-                <div class="offset-md-2 col-md-8 contact-information">
-                    <div class="row justify-content-center">
-                    <div class="col-md-4 col-sm-4 col-12 contact-info wow fadeInUp" data-wow-delay="0.8s">
-                        <i class="fa fa-envelope" aria-hidden="true"></i>
-                        <p><a href="mailto:gimanthad@gmail.com">gimanthad@gmail.com</a></p>
-                    </div>
-                    </div>
-                </div> <!-- information end -->
-                <!--Contact Form-->
-                <!--<div class="col-md-8 offset-md-2 wow fadeInUp" data-wow-delay="1s">
-                    <form class="col-md-12 contact-form" method="POST" action="mail.php">
-                        <div class="row">
-                            <!--Name-->
-                            <!-- <div class="col-md-6">
-                                <input id="con_name" name="con_name" class="form-inp requie" type="text" placeholder="Name">
-                            </div> -->
-                            <!--Email-->
-                            <!-- <div class="col-md-6">
-                                <input id="con_email" name="con_email" class="form-inp requie" type="text" placeholder="Email">
-                            </div>
-                            <div class="col-md-12"> -->
-                                <!--Message-->
-                                <!-- <textarea name="con_message" id="con_message" class="requie" placeholder="Message" rows="8"></textarea>
-                                <input id="con_submit" class="site-button" type="submit" value="SEND A MESSAGE">
-                            </div>
-                        </div>
-                    </form> -->
-                <!-- </div> contact form end -->
-            </div>    
-        </div>
-    </section>
-    <footer>
-        <div class="container">
-            <div class="social">
-                <a href="https://www.linkedin.com/in/gimantha-dissanayake-303630145/?originalSubdomain=lk" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i>  </a>
-                <a href="https://github.com/GimanthaDissanayake" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>  </a>
-                <a href="https://twitter.com/gimantha_" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter" aria-hidden="true"></i>  </a>
-                <a href="https://www.facebook.com/gimantha.dissanayake/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook" aria-hidden="true"></i>  </a>
-            </div>
-            <p>Copyright © 2026 Gimantha Dissanayake, All rights Reserved. <br/></p>
-        </div>
-    </footer>
-    
-<!-- Javascripts -->
-<script src="js/jquery-3.7.1.min.js"></script><!-- jQuery library -->
-<script src="js/wow.min.js"></script>
-<script src="js/isotope.pkgd.min.js"></script>
-<script src="js/typed.js"></script>
-<script src="js/jquery.magnific-popup.min.js"></script>
-<script src="js/main.js"></script>
-    
-    
- 
+  <header class="name-panel">
+    <h1><span>Gimantha</span><span>Dissanayake</span></h1>
+    <p class="headline">IT Consultant, AI Engineering</p>
+  </header>
+  <main class="content">
+    <p class="summary">IT consultant building practical AI solutions, backed by years of hands-on software engineering.</p>
+    <ul class="links">
+      <li class="main"><a href="https://www.linkedin.com/in/gimantha-dissanayake" target="_blank" rel="noopener noreferrer"><span class="label">Connect</span><span class="value">Connect on LinkedIn</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="https://github.com/GimanthaDissanayake" target="_blank" rel="noopener noreferrer"><span class="label">Code</span><span class="value">GitHub</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+      <li><a href="mailto:gimanthad@gmail.com"><span class="label">Email</span><span class="value">gimanthad@gmail.com</span><span class="arrow" aria-hidden="true">&rarr;</span></a></li>
+    </ul>
+    <footer>&copy; 2026 Gimantha Dissanayake</footer>
+  </main>
 </body>
 </html>
