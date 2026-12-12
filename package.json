@@ -7,7 +7,7 @@
     "security-check": "retire --path . --outputformat text"
   },
   "devDependencies": {
-    "retire": "^5.2.0"
+    "retire": "^6.1.2"
   },
   "overrides": {
     "basic-ftp": "^6.2.4"
