@@ -8,5 +8,8 @@
   },
   "devDependencies": {
     "retire": "^5.2.0"
+  },
+  "overrides": {
+    "basic-ftp": "^6.2.4"
   }
 }
