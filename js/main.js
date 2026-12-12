@@ -2,17 +2,6 @@
 $(window).on('load', function() {
     
 
-        // LIGHTBOX VIDEO
-    $('.popup-youtube, .popup-vimeo, .popup-gmaps').magnificPopup({
-		disableOn: 700,
-		type: 'iframe',
-		mainClass: 'mfp-fade',
-		removalDelay: 160,
-		preloader: false,
-
-		fixedContentPos: false
-	});
-        
 //PRELOADER
  $('#preloader').delay(350).fadeOut('slow'); // will fade out the white DIV that covers the website.
 
@@ -145,96 +134,5 @@ $('.responsive').on('click', function (e) {
         zoom:{enabled: true, duration: 300}
     });
     
-       // OWL CAROUSEL GENERAL JS
-    var owlcar = $('.owl-carousel');
-    if (owlcar.length) {
-        owlcar.each(function () {
-            var $owl = $(this);
-            var itemsData = $owl.data('items');
-            var autoPlayData = $owl.data('autoplay');
-            var paginationData = $owl.data('pagination');
-            var navigationData = $owl.data('navigation');
-            var stopOnHoverData = $owl.data('stop-on-hover');
-            var itemsDesktopData = $owl.data('items-desktop');
-            var itemsDesktopSmallData = $owl.data('items-desktop-small');
-            var itemsTabletData = $owl.data('items-tablet');
-            var itemsTabletSmallData = $owl.data('items-tablet-small');
-            $owl.owlCarousel({
-                items: itemsData
-                , pagination: paginationData
-                , navigation: navigationData
-                , autoPlay: autoPlayData
-                , stopOnHover: stopOnHoverData
-                , navigationText: ["<", ">"]
-                , itemsCustom: [
-                    [0, 1]
-                    , [500, itemsTabletSmallData]
-                    , [710, itemsTabletData]
-                    , [992, itemsDesktopSmallData]
-                    , [1199, itemsDesktopData]
-                ]
-            , });
-        });
-    }
     
-    
-}); // document ready end 
-
-
-
-/* Contact Form JS*/
-(function($){
-   'use strict'; 
-   
-   $(".contact-form").on('submit', function(e){
-        e.preventDefault();
-        
-        var uri = $(this).attr('action');
-        $("#con_submit").val('Wait...');
-        var con_name = $("#con_name").val();
-        var con_email = $("#con_email").val();
-        var con_message = $("#con_message").val();
-        
-        var required = 0;
-        $(".requie", this).each(function() {
-            if ($(this).val() == '')
-            {
-                $(this).addClass('reqError');
-                required += 1;
-            }
-            else
-            {
-                if ($(this).hasClass('reqError'))
-                {
-                    $(this).removeClass('reqError');
-                    if (required > 0)
-                    {
-                        required -= 1;
-                    }
-                }
-            }
-        });
-        if (required === 0)
-        {
-            $.ajax({
-                type: "POST",
-                url: 'mail.php',
-                data: {con_name: con_name, con_email: con_email, con_message: con_message},
-                success: function(data)
-                {
-                    $(".contact-form input, .contact-form textarea").val('');
-                    $("#con_submit, .sitebtn").val('Done!');
-					$("#con_submit .sitebtn").addClass("ok");
-                }
-            });
-        }
-        else
-        {
-            $("#con_submit, .sitebtn").val('Failed!');
-        }
-   });
-   $(".requie").keyup(function() {
-        $(this).removeClass('reqError');
-    });
-   
-})(jQuery);
+}); // document ready end
